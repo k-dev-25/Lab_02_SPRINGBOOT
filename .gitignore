@@ -1,0 +1,19 @@
+# Lab reference documents (excluded from repository)
+Film Festival Submission Portal.pdf
+lab-02-film-festival-submission-portal.pdf
+
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS & logs
+.DS_Store
+*.log
